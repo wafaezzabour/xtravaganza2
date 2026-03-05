@@ -1,0 +1,4 @@
+POST http://localhost:3001/api/quiz/submit
+Content-Type: application/json
+
+{"answers":["A","B","C","D","A","B","C","D","A","B","C","D"]}

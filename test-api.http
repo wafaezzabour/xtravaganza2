@@ -1,0 +1,56 @@
+### Test de connexion
+GET http://localhost:3001/api/ping
+
+### Récupérer toutes les questions
+GET http://localhost:3001/api/questions
+
+### Récupérer une question spécifique (si tu avais cet endpoint)
+# GET http://localhost:3001/api/questions/1
+
+### Soumettre le quiz
+POST http://localhost:3001/api/quiz/submit
+Content-Type: application/json
+
+{
+    "answers": ["A", "B", "C", "D", "A", "B", "C", "D", "A", "B", "C", "D"]
+}
+
+### Soumettre le quiz (Earth majoritaire)
+POST http://localhost:3001/api/quiz/submit
+Content-Type: application/json
+
+{
+    "answers": ["B", "B", "B", "B", "B", "B", "A", "C", "D", "A", "C", "D"]
+}
+
+### Soumettre le quiz (Water majoritaire)
+POST http://localhost:3001/api/quiz/submit
+Content-Type: application/json
+
+{
+    "answers": ["A", "A", "A", "A", "A", "A", "B", "C", "D", "B", "C", "D"]
+}
+
+### Récupérer la tribu Earth
+GET http://localhost:3001/api/tribe/earth
+
+### Récupérer la tribu Water
+GET http://localhost:3001/api/tribe/water
+
+### Récupérer la tribu Air
+GET http://localhost:3001/api/tribe/air
+
+### Récupérer la tribu Fire
+GET http://localhost:3001/api/tribe/fire
+
+### Récupérer toutes les tribus
+GET http://localhost:3001/api/tribes
+
+### Générer une image (version simplifiée)
+POST http://localhost:3001/api/generate-image
+Content-Type: application/json
+
+{
+    "tribe": "Earth",
+    "username": "MonNom"
+}
